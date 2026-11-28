@@ -68,7 +68,7 @@ https://www.ariel10.net/yad-vashem
 
 ### מערכת Access איטית ברשת? כך מאבחנים ומתקנים
 https://www.ariel10.net/access-slow-network
-אריאל פיתוח תוכנה - מערכת Access איטית ברשת? כך מאבחנים ומתקנים
+מערכת Access איטית ברשת? אבחון ותיקון של שאילתות, אינדקסים, נעילות ותצורת רשת – בלי לבנות מחדש. אבחון ראשוני ללא עלות.
 
 ### צור קשר — אבחון ראשוני ללא עלות | אריאל פיתוח תוכנה
 https://www.ariel10.net/contact
@@ -80,11 +80,11 @@ https://www.ariel10.net/blog
 
 ### תוכנה לניהול בטיחות - אריאל פיתוח תוכנה
 https://www.ariel10.net/safety-software
-אריאל פיתוח תוכנה - תוכנה לניהול בטיחות - אריאל פיתוח תוכנה
+תוכנה לניהול בטיחות בעבודה: תאונות, בדיקות תקופתיות, הדרכות, סקרי סיכונים ופעולות מתקנות – במקום אחד. מותקנת אצלכם, רכישה חד-פעמית בלי מנוי.
 
 ### תוכנה לניהול ספרייה - אריאל פיתוח תוכנה
 https://www.ariel10.net/library-software
-אריאל פיתוח תוכנה - תוכנה לניהול ספרייה - אריאל פיתוח תוכנה
+תוכנה לניהול ספריית בית ספר: השאלות, החזרות, קוראים ומלאי ספרים. 2,500 ₪ + מע״מ, מותקנת אצלכם.
 
 ### Access 2016, 2019 או 2021 בלי תמיכה – מה עושים עכשיו?
 https://www.ariel10.net/access-end-of-support
@@ -96,10 +96,7 @@ https://www.ariel10.net/access-64-bit
 
 ### כמה עולה תיקון Access
 https://www.ariel10.net/access-repair-cost
-תיקון ושדרוג מערכות Microsoft Access: 180–220 ₪ לשעה + מע"מ. אבחון ראשוני ללא עלות, והערכת שעות רק אחרי שמכירים את המערכת.
-
-### Page
-https://www.ariel10.net/access-copy-2
+תיקון ושדרוג מערכות Microsoft Access: 180–220 ₪ לשעה + מע״מ. אבחון ראשוני ללא עלות, והערכת שעות רק אחרי שמכירים את המערכת.
 
 ### Access ב-2026 – האם עדיין כדאי?
 https://www.ariel10.net/blog/access-2026
@@ -141,7 +138,7 @@ Information about WCAG compliance and accessibility features.
   - `name` (text, required)
   - `email` (email)
   - `phone` (tel, required)
-  - `message` (textarea, required)
+  - `message` (textarea)
   - `privacy_consent` (checkbox, required)
 
 ---

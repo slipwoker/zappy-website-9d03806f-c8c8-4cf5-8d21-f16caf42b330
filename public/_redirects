@@ -1,5 +1,5 @@
 # Clean URL redirects for Render static hosting
-# Generated: 2026-11-28T21:20:45.940Z
+# Generated: 2026-11-28T21:25:10.938Z
 # NOTE: Render uses render.yaml for routing, not _redirects (that is Netlify)
 # This file is kept for reference only
 
@@ -28,7 +28,6 @@
 /access-end-of-support  /access-end-of-support.html  200!
 /access-64-bit  /access-64-bit.html  200!
 /access-repair-cost  /access-repair-cost.html  200!
-/access-copy-2  /access-copy-2.html  200!
 /blog/access-2026  /blog/access-2026.html  200!
 /access-developer-left  /access-developer-left.html  200!
 
