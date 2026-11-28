@@ -40058,6 +40058,54 @@ body:not(#_z):not(#_y):not(#_w) .rate-banner a {
 body:not(#_z):not(#_y):not(#_w) .services-benefit-desc strong {
   color: #1e293b !important;
 }
+
+body:not(#_z):not(#_y):not(#_w) .contact-card-action--whatsapp, body:not(#_z):not(#_y):not(#_w) .contact-card-action--whatsapp span, body:not(#_z):not(#_y):not(#_w) .contact-reassurance-btn-whatsapp, body:not(#_z):not(#_y):not(#_w) .contact-reassurance-btn-whatsapp span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w) .navbar .navbar-cta-btn {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w) .navbar .navbar-cta-btn span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w) .index-cta-btn-primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w) .index-cta-btn-primary i {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w) .index-cta-btn-primary span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w) .cta-dark-final__btn--primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w) .contact-reassurance-btn-primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w) .cta-dark-final__btn--primary span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w) .contact-reassurance-btn-primary span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w) .rate-banner a {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w) .services-benefit-desc strong {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
