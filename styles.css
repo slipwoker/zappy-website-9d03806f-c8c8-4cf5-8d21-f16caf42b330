@@ -39684,11 +39684,11 @@ body:not(#_z):not(#_y) .navbar .navbar-cta-btn:hover {
 
 @media (min-width: 769px) {
 body:not(#_z) #navMenu > li:nth-child(n+7) {
-  display: none !important;
+
 }
 
 body:not(#_z) #navMenu > li.zappy-nav-more-item {
-  display: list-item !important;
+
 }
 
 body:not(#_z) .navbar .nav-cta-container {
