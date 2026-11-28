@@ -103,9 +103,11 @@ https://www.ariel10.net/access-copy-2
 
 ### Access ב-2026 – האם עדיין כדאי?
 https://www.ariel10.net/blog/access-2026
+האם Microsoft Access עדיין נתמך ב-2026? מה הסתיים בגרסאות 2016, 2019 ו-2021, מתי Access עדיין הבחירה הנכונה ומתי כדאי לעבור ל-SQL Server.
 
-### Page
-https://www.ariel10.net/access-copy
+### המתכנת נעלם
+https://www.ariel10.net/access-developer-left
+המתכנת עזב ואין תיעוד? כך ממשיכים לעבוד עם מערכת ה-Access בלי לבנות מחדש: מה לבדוק היום, ואיך מקבלים מערכת בלי תיעוד. אבחון ראשוני ללא עלות.
 
 ## Legal & Policy
 
@@ -139,7 +141,7 @@ Information about WCAG compliance and accessibility features.
   - `name` (text, required)
   - `email` (email)
   - `phone` (tel, required)
-  - `message` (textarea)
+  - `message` (textarea, required)
   - `privacy_consent` (checkbox, required)
 
 ---
