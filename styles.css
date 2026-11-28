@@ -40106,6 +40106,125 @@ body:not(#_z):not(#_y):not(#_w) .rate-banner a {
 body:not(#_z):not(#_y):not(#_w) .services-benefit-desc strong {
   color: var(--surface-color, var(--surface, #FFFFFF)) !important;
 }
+
+.access-recovery-section {
+  background: var(--surface-color, var(--surface, #FFFFFF));
+  color: var(--text-dark);
+  padding: 80px 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.access-recovery-section .access-recovery-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  direction: rtl;
+}
+
+.access-recovery-section .access-recovery-header {
+  text-align: right;
+  margin-bottom: 40px;
+}
+
+.access-recovery-section .access-recovery-title {
+  font-family: 'IBM Plex Sans Hebrew', 'Assistant', 'Heebo', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+  color: var(--text-dark);
+  margin: 0 0 12px 0;
+  text-align: right;
+}
+
+.access-recovery-section .access-recovery-subtitle {
+  font-family: 'IBM Plex Sans Hebrew', 'Assistant', 'Heebo', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin: 0;
+  text-align: right;
+  max-width: 720px;
+}
+
+.access-recovery-section .access-recovery-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 32px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.access-recovery-section .access-recovery-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: var(--surface-color, var(--surface, #FFFFFF));
+  border: 1px solid #E5E7EB;
+  border-radius: 16px;
+  padding: 18px 22px;
+}
+
+.access-recovery-section .access-recovery-bullet {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+  border: 2px solid var(--accent-color, var(--accent, #2563EB));
+  color: var(--accent-color, var(--accent, #2563EB));
+  font-family: 'IBM Plex Sans Hebrew', 'Assistant', 'Heebo', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  border-radius: 50%;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.access-recovery-section .access-recovery-text {
+  font-family: 'IBM Plex Sans Hebrew', 'Assistant', 'Heebo', sans-serif;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--text-dark);
+  text-align: right;
+  flex: 1;
+}
+
+.access-recovery-section .access-recovery-note {
+  font-family: 'IBM Plex Sans Hebrew', 'Assistant', 'Heebo', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin: 0;
+  text-align: right;
+  padding: 14px 20px;
+  background: #F8FAFC;
+  border-inline-end: 3px solid var(--accent-color, var(--accent, #2563EB));
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+.access-recovery-section {
+  padding: 60px 16px;
+}
+
+.access-recovery-section .access-recovery-title {
+  font-size: 1.7rem;
+}
+
+.access-recovery-section .access-recovery-step {
+  padding: 16px;
+  gap: 12px;
+}
+}
+/* zappy-self-heal */
+.access-recovery-section { padding: 80px 16px !important; }
+.access-recovery-section .access-recovery-step { gap: 16px !important; }
+
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
