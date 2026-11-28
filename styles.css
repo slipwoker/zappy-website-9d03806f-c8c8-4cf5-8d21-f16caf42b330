@@ -40225,6 +40225,10 @@ body:not(#_z):not(#_y):not(#_w) .services-benefit-desc strong {
 .access-recovery-section { padding: 80px 16px !important; }
 .access-recovery-section .access-recovery-step { gap: 16px !important; }
 
+
+body:not(#_z):not(#_y):not(#_w):not(#_v) .services-benefit-desc strong {
+  color: #1e293b !important;
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
