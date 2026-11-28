@@ -5232,7 +5232,7 @@ html[dir="rtl"] .footer-contact li > a { flex-direction: row !important; }
   font-family: 'Rubik', sans-serif;
   font-size: 1rem;
   line-height: 1.7;
-  color: var(--text-dark);
+  color: #334155;
   margin: 0 auto 32px auto;
   max-width: 580px;
   position: relative;
@@ -5310,7 +5310,7 @@ html[dir="rtl"] .footer-contact li > a { flex-direction: row !important; }
   font-family: 'Rubik', sans-serif;
   font-size: 0.875rem;
   line-height: 1.6;
-  color: var(--text-muted);
+  color: #64748b;
   margin: 0;
   position: relative;
   z-index: 1;
@@ -31740,11 +31740,11 @@ body .whatsapp-float { display: none !important; }
 }
 
 .services-closing-cta-section .services-cta-subtext {
-  color: rgba(241,245,249,0.82) !important;
+  color: #334155;
 }
 
 .services-closing-cta-section .services-cta-note {
-  color: rgba(241,245,249,0.55) !important;
+  color: #64748b;
 }
 
 .services-closing-cta-section .services-btn-primary {
@@ -39696,6 +39696,367 @@ body:not(#_z) .navbar .nav-cta-container {
   position: relative !important;
   z-index: 2 !important;
 }
+}
+
+body:not(#_z):not(#_y) .services-closing-cta-section .services-cta-subtext, body:not(#_z):not(#_y) .services-closing-cta-section .services-cta-subtext strong {
+  color: #334155 !important;
+}
+
+body:not(#_z):not(#_y) .services-closing-cta-section .services-cta-note {
+  color: #64748b !important;
+}
+
+body:not(#_z):not(#_y) .navbar .navbar-cta-btn {
+  color: #334155 !important;
+}
+
+body:not(#_z):not(#_y) .navbar .navbar-cta-btn span {
+  color: #334155 !important;
+}
+
+body:not(#_z):not(#_y) .index-cta-btn-primary {
+  background: var(--accent-color, var(--accent, #2563EB)) !important;
+  border-color: var(--accent-color, var(--accent, #2563EB)) !important;
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) footer.nf p, body:not(#_z):not(#_y) footer.nf a, body:not(#_z):not(#_y) footer.nf li {
+  color: #334155 !important;
+}
+
+body:not(#_z):not(#_y) footer.nf .nf__col-title {
+  color: var(--text-color, var(--text, var(--text-dark, #0F172A))) !important;
+}
+
+body:not(#_z):not(#_y) .cta-dark-final__subheading, body:not(#_z):not(#_y) .software-cta-text, body:not(#_z):not(#_y) .contact-reassurance-body, body:not(#_z):not(#_y) .contact-reassurance-body strong {
+  color: #334155 !important;
+}
+
+body:not(#_z):not(#_y) .familiar-cta-btn {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .services-benefits-cta-btn {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .services-btn-primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .abv2__btn-primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .exp-cta-btn {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .btn-primary-profile {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .experience-portfolio-btn {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .btn-primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .software-cta-btn-primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .access-cta__btn {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .btn-pill {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .contact-submit-btn {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .contact-faq-cta-btn {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .contact-reassurance-btn-primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .contact-reassurance-btn-whatsapp {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .contact-card-action--whatsapp {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .ssh-btn-primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .lsh-btn-primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .hero-cta {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .familiar-cta-btn span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .services-benefits-cta-btn span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .services-btn-primary span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .abv2__btn-primary span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .exp-cta-btn span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .btn-primary-profile span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .experience-portfolio-btn span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .btn-primary span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .software-cta-btn-primary span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .access-cta__btn span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .btn-pill span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .contact-submit-btn span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .contact-faq-cta-btn span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .contact-reassurance-btn-primary span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .contact-reassurance-btn-whatsapp span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .contact-card-action--whatsapp span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .ssh-btn-primary span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .lsh-btn-primary span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .index-cta-btn-primary span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .hero-cta span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .navbar .navbar-cta-btn {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .navbar .navbar-cta-btn span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .services-closing-cta-section .services-cta-subtext {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .services-closing-cta-section .services-cta-subtext strong {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .services-closing-cta-section .services-cta-note {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .index-cta-btn-primary {
+  color: #334155 !important;
+}
+
+body:not(#_z):not(#_y) .cta-dark-final__badge span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .familiar-cta-btn span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .services-benefits-cta-btn span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .services-btn-primary span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .abv2__btn-primary span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .exp-cta-btn span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .btn-primary-profile span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .experience-portfolio-btn span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .btn-primary span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .software-cta-btn-primary span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .access-cta__btn span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .btn-pill span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .contact-submit-btn span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .contact-faq-cta-btn span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .contact-reassurance-btn-primary span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .contact-reassurance-btn-whatsapp span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .contact-card-action--whatsapp span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .ssh-btn-primary span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .lsh-btn-primary span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .index-cta-btn-primary span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .hero-cta span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .navbar .navbar-cta-btn {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .navbar .navbar-cta-btn span {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .services-closing-cta-section .services-cta-subtext {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .services-closing-cta-section .services-cta-subtext strong {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .services-closing-cta-section .services-cta-note {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) footer.nf p {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) footer.nf a {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) footer.nf li {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) footer.nf .nf__col-title {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y) .contact-reassurance-body strong {
+  color: #1d4ed8 !important;
+}
+
+body:not(#_z):not(#_y):not(#_w) .navbar .navbar-cta-btn, body:not(#_z):not(#_y):not(#_w) .navbar .navbar-cta-btn span, body:not(#_z):not(#_y):not(#_w) .index-cta-btn-primary, body:not(#_z):not(#_y):not(#_w) .index-cta-btn-primary i, body:not(#_z):not(#_y):not(#_w) .index-cta-btn-primary span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w) .cta-dark-final__btn--primary, body:not(#_z):not(#_y):not(#_w) .contact-reassurance-btn-primary {
+  background: var(--accent-color, var(--accent, #2563EB)) !important;
+  border-color: var(--accent-color, var(--accent, #2563EB)) !important;
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w) .cta-dark-final__btn--primary span, body:not(#_z):not(#_y):not(#_w) .contact-reassurance-btn-primary span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w) .rate-banner a {
+  color: #bfdbfe !important;
+  text-decoration: underline;
+}
+
+body:not(#_z):not(#_y):not(#_w) .services-benefit-desc strong {
+  color: #1e293b !important;
 }
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
