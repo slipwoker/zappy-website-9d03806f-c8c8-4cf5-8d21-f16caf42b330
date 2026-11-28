@@ -39075,6 +39075,612 @@ body:not(#_z) .navbar .zappy-nav-more-item.open > .sub-menu, body:not(#_z) .navb
 .blog-improve-system-performance-blog-article-section a.btn-primary[data-element-id="btn-1788266680924-onhydv30u"] {
   color: var(--surface-color, var(--surface, #FFFFFF)) !important;
 }
+
+.access-error-msg-section {
+  background: #FAFAF7;
+  color: var(--text-dark);
+  padding: 80px 16px;
+  position: relative;
+  overflow: hidden;
+  direction: rtl;
+}
+
+#access-error-msg-section .access-error-msg-container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+#access-error-msg-section .access-error-msg-header {
+  text-align: right;
+  margin-bottom: 40px;
+}
+
+#access-error-msg-section .access-error-msg-title {
+  font-family: 'IBM Plex Sans Hebrew','Assistant','Heebo',sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--text-dark);
+  margin: 0 0 12px 0;
+}
+
+#access-error-msg-section .access-error-msg-subtitle {
+  font-family: 'IBM Plex Sans Hebrew','Assistant','Heebo',sans-serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+#access-error-msg-section .access-error-msg-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  direction: rtl;
+}
+
+#access-error-msg-section .access-error-msg-card {
+  background: var(--surface-color, var(--surface, #FFFFFF));
+  border: 1px solid #E5E7EB;
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+#access-error-msg-section .access-error-msg-code {
+  font-family: 'IBM Plex Sans Hebrew','Assistant','Heebo',sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--primary);
+  margin: 0 0 10px 0;
+  text-align: right;
+}
+
+#access-error-msg-section .access-error-msg-desc {
+  font-family: 'IBM Plex Sans Hebrew','Assistant','Heebo',sans-serif;
+  font-size: 0.98rem;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--text-dark);
+  margin: 0;
+  text-align: right;
+}
+
+#access-error-msg-section .access-error-msg-action {
+  background: var(--surface-color, var(--surface, #FFFFFF));
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  padding: 28px 24px;
+  margin-top: 32px;
+}
+
+#access-error-msg-section .access-error-msg-action-title {
+  font-family: 'IBM Plex Sans Hebrew','Assistant','Heebo',sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text-dark);
+  margin: 0 0 16px 0;
+  text-align: right;
+}
+
+#access-error-msg-section .access-error-msg-checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#access-error-msg-section .access-error-msg-checklist li {
+  font-family: 'IBM Plex Sans Hebrew','Assistant','Heebo',sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--text-dark);
+  text-align: right;
+  padding-right: 26px;
+  position: relative;
+}
+
+#access-error-msg-section .access-error-msg-cta-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+#access-error-msg-section .access-error-msg-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--primary);
+  color: var(--surface-color, var(--surface, #FFFFFF));
+  padding: 14px 30px;
+  border-radius: 100px;
+  font-family: 'IBM Plex Sans Hebrew','Assistant','Heebo',sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: background 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+  box-shadow: 0 8px 20px rgba(30,78,216,0.16);
+}
+
+@media (max-width: 1024px) {
+#access-error-msg-section .access-error-msg-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+}
+
+@media (max-width: 768px) {
+.access-error-msg-section {
+  padding: 60px 16px;
+}
+
+#access-error-msg-section .access-error-msg-grid {
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+#access-error-msg-section .access-error-msg-title {
+  font-size: 1.6rem;
+}
+
+#access-error-msg-section .access-error-msg-btn {
+  width: 100%;
+  justify-content: center;
+}
+}
+/* zappy-self-heal */
+.access-error-msg-section { padding: 80px 16px !important; }
+#access-error-msg-section .access-error-msg-grid { display: grid !important; }
+#access-error-msg-section .access-error-msg-grid { gap: 24px !important; }
+
+
+#access-error-msg-section .access-error-msg-card:hover {
+  box-shadow: 0 8px 24px rgba(15,23,42,0.10);
+  transform: translateY(-2px);
+}
+
+#access-error-msg-section .access-error-msg-checklist li::before {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  background: rgba(36,87,255,0.12);
+}
+
+#access-error-msg-section .access-error-msg-btn:hover {
+  background: #1D4ED8;
+  box-shadow: 0 10px 26px rgba(30,78,216,0.26);
+  transform: translateY(-1px);
+}
+
+.services-faq-section {
+  background: var(--surface-color, var(--surface, #FFFFFF));
+  color: var(--text-dark);
+  padding: 80px 16px 96px;
+  position: relative;
+  overflow: visible;
+  direction: rtl;
+}
+
+.services-faq-section__container {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.services-faq-section__header {
+  width: 100%;
+  max-width: 860px;
+  margin-inline-end: auto;
+  margin-inline-start: 0;
+  margin-bottom: 40px;
+  text-align: right;
+}
+
+.services-faq-section__title {
+  font-family: 'IBM Plex Sans Hebrew', 'Assistant', 'Heebo', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+  color: var(--text-dark);
+  margin: 0 0 8px 0;
+}
+
+.services-faq-section__subtitle {
+  font-family: 'IBM Plex Sans Hebrew', 'Assistant', 'Heebo', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+  line-height: 1.75;
+  color: var(--text-muted);
+  margin: 0;
+  text-align: right;
+}
+
+.services-faq-section__list {
+  width: 100%;
+  max-width: 860px;
+  margin-inline-end: auto;
+  margin-inline-start: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.services-faq-section__faq-card {
+  background: var(--surface-color, var(--surface, #FFFFFF));
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  padding: 22px 24px;
+  text-align: right;
+  transition: box-shadow 0.2s ease;
+}
+
+.services-faq-section__faq-card:hover {
+  box-shadow: 0 4px 20px rgba(30,41,59,0.08);
+}
+
+.services-faq-section__faq-question {
+  font-family: 'IBM Plex Sans Hebrew', 'Assistant', 'Heebo', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--text-dark);
+  margin: 0 0 10px 0;
+}
+
+.services-faq-section__faq-answer {
+  font-family: 'IBM Plex Sans Hebrew', 'Assistant', 'Heebo', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin: 0;
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+.services-faq-section {
+  padding: 60px 16px 64px;
+}
+
+.services-faq-section__header {
+  margin-bottom: 28px;
+}
+
+.services-faq-section__title {
+  font-size: 1.7rem;
+}
+
+.services-faq-section__subtitle {
+  font-size: 0.95rem;
+}
+
+.services-faq-section__list {
+  gap: 12px;
+}
+
+.services-faq-section__faq-card {
+  padding: 18px 16px;
+  border-radius: 12px;
+}
+
+.services-faq-section__faq-question {
+  font-size: 1.2rem;
+}
+
+.services-faq-section__faq-answer {
+  font-size: 0.9rem;
+}
+}
+/* zappy-self-heal */
+.services-faq-section { padding: 80px 16px 96px !important; }
+.services-faq-section__header { margin-bottom: 40px !important; }
+.services-faq-section__faq-card { border-radius: 16px !important; }
+.services-faq-section__faq-card { padding: 22px 24px !important; }
+
+
+.guide-faq-section {
+  background: var(--surface-color, var(--surface, #FFFFFF));
+  color: var(--text-dark);
+  padding: 80px 16px 40px;
+  position: relative;
+  overflow: visible;
+  direction: rtl;
+}
+
+.guide-faq-section__container {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.guide-faq-section__header {
+  width: 100%;
+  max-width: 860px;
+  margin-inline-end: auto;
+  margin-inline-start: 0;
+  margin-bottom: 40px;
+  text-align: right;
+}
+
+.guide-faq-section__title {
+  font-family: 'IBM Plex Sans Hebrew', 'Assistant', 'Heebo', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+  color: var(--text-dark);
+  margin: 0 0 8px 0;
+}
+
+.guide-faq-section__subtitle {
+  font-family: 'IBM Plex Sans Hebrew', 'Assistant', 'Heebo', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+  line-height: 1.75;
+  color: var(--text-muted);
+  margin: 0;
+  text-align: right;
+}
+
+.guide-faq-section__list {
+  width: 100%;
+  max-width: 860px;
+  margin-inline-end: auto;
+  margin-inline-start: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.guide-faq-section__faq-card {
+  background: var(--surface-color, var(--surface, #FFFFFF));
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  padding: 22px 24px;
+  text-align: right;
+  transition: box-shadow 0.2s ease;
+}
+
+.guide-faq-section__faq-card:hover {
+  box-shadow: 0 4px 20px rgba(30,41,59,0.08);
+}
+
+.guide-faq-section__faq-question {
+  font-family: 'IBM Plex Sans Hebrew', 'Assistant', 'Heebo', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--text-dark);
+  margin: 0 0 10px 0;
+}
+
+.guide-faq-section__faq-answer {
+  font-family: 'IBM Plex Sans Hebrew', 'Assistant', 'Heebo', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin: 0;
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+.guide-faq-section {
+  padding: 60px 16px 32px;
+}
+
+.guide-faq-section__header {
+  margin-bottom: 28px;
+}
+
+.guide-faq-section__title {
+  font-size: 1.7rem;
+}
+
+.guide-faq-section__subtitle {
+  font-size: 0.95rem;
+}
+
+.guide-faq-section__list {
+  gap: 12px;
+}
+
+.guide-faq-section__faq-card {
+  padding: 18px 16px;
+  border-radius: 12px;
+}
+
+.guide-faq-section__faq-question {
+  font-size: 1.2rem;
+}
+
+.guide-faq-section__faq-answer {
+  font-size: 0.9rem;
+}
+}
+/* zappy-self-heal */
+.guide-faq-section { padding: 80px 16px 40px !important; }
+.guide-faq-section__header { margin-bottom: 40px !important; }
+.guide-faq-section__faq-card { border-radius: 16px !important; }
+.guide-faq-section__faq-card { padding: 22px 24px !important; }
+
+
+.safety-software-local-section {
+  background: var(--surface-color, var(--surface, #FFFFFF));
+  color: var(--text-dark);
+  padding: 80px 24px;
+  direction: rtl;
+  position: relative;
+  font-family: 'IBM Plex Sans Hebrew', 'Assistant', 'Heebo', sans-serif;
+}
+
+.safety-software-local-section .ssl-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.safety-software-local-section .ssl-header {
+  max-width: 680px;
+  margin-bottom: 48px;
+}
+
+.safety-software-local-section .ssl-title {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--text-dark);
+  margin: 0 0 16px 0;
+  text-align: right;
+}
+
+.safety-software-local-section .ssl-subtitle {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  text-align: right;
+  margin: 0;
+}
+
+.safety-software-local-section .ssl-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  direction: rtl;
+  margin-bottom: 48px;
+}
+
+.safety-software-local-section .ssl-card {
+  background: var(--surface-color, var(--surface, #FFFFFF));
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  padding: 32px 28px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transition: box-shadow 0.22s ease, transform 0.22s ease;
+}
+
+.safety-software-local-section .ssl-card:hover {
+  box-shadow: 0 12px 40px rgba(30, 41, 59, 0.1);
+  transform: translateY(-3px);
+}
+
+.safety-software-local-section .ssl-card-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.safety-software-local-section .ssl-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.safety-software-local-section .ssl-card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--text-dark);
+  margin: 0;
+  text-align: right;
+}
+
+.safety-software-local-section .ssl-card-text {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin: 0;
+  text-align: right;
+}
+
+.safety-software-local-section .ssl-video-block {
+  margin-top: 0;
+}
+
+.safety-software-local-section .ssl-video-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0 0 16px 0;
+  text-align: right;
+}
+
+.safety-software-local-section .ssl-video-frame {
+  position: relative;
+  width: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  box-shadow: 0 4px 20px rgba(30, 41, 59, 0.08);
+  background: var(--text-color, var(--text, var(--text-dark, #0F172A)));
+}
+
+.safety-software-local-section .ssl-video-frame iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+@media (max-width: 768px) {
+.safety-software-local-section {
+  padding: 56px 16px;
+}
+
+.safety-software-local-section .ssl-title {
+  font-size: 1.6rem;
+}
+
+.safety-software-local-section .ssl-grid {
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.safety-software-local-section .ssl-card {
+  padding: 24px 20px 22px;
+}
+}
+/* zappy-self-heal */
+.safety-software-local-section { padding: 80px 24px !important; }
+.safety-software-local-section .ssl-grid { display: grid !important; }
+.safety-software-local-section .ssl-grid { gap: 24px !important; }
+.safety-software-local-section .ssl-card { padding: 32px 28px 28px !important; }
+
+/* zappy-self-heal */
+html body .safety-software-local-section .ssl-grid { display: grid !important; }
+
+
+body:not(#_z):not(#_y) .navbar .navbar-cta-btn, body:not(#_z):not(#_y) .navbar .navbar-cta-btn span {
+  background: var(--accent-color, var(--accent, #2563EB)) !important;
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+  border-color: var(--accent-color, var(--accent, #2563EB)) !important;
+}
+
+body:not(#_z):not(#_y) .navbar .navbar-cta-btn:hover {
+  background: #1d4ed8 !important;
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
