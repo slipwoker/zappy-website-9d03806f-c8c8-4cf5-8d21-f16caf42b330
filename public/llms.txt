@@ -90,6 +90,16 @@ https://www.ariel10.net/library-software
 https://www.ariel10.net/access-end-of-support
 Access 2016, 2019 ו-2021 כבר לא מקבלים עדכוני אבטחה. מה זה אומר, האם Access מפסיק, ו-3 אפשרויות לשדרג בלי לבנות את המערכת מחדש.
 
+### מעבר ל-64 ביט
+https://www.ariel10.net/access-64-bit
+המערכת לא עובדת אחרי מעבר ל-Office 64 ביט? שגיאות Declare, PtrSafe ופקדי ActiveX. התאמת מערכת Access קיימת ל-64 ביט בלי לבנות מחדש. אבחון ראשוני ללא עלות.
+
+### כמה עולה תיקון Access
+https://www.ariel10.net/access-repair-cost
+
+### Page
+https://www.ariel10.net/access-copy-2
+
 ## Legal & Policy
 
 ### Privacy Policy

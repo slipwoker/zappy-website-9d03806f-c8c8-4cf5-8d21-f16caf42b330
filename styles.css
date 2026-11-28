@@ -37893,7 +37893,7 @@ html body:not(#_) .hero-clean__img-col,html body:not(#_) .abv2__img-col,html bod
 html body:not(#_) .hero-clean__btn-primary,html body:not(#_) .services-btn-primary,html body:not(#_) .abv2__btn-primary,html body:not(#_) .btn-primary-profile,html body:not(#_) .software-cta-btn-primary,html body:not(#_) .ssh-btn-primary,html body:not(#_) .lsh-btn-primary,html body:not(#_) .btn-primary:not(.hero-clean__btn-whatsapp),html body:not(#_) .access-hero-cta-btn,html body:not(#_) .access-cta__btn,html body:not(#_) .contact-submit-btn,html body:not(#_) .btn-pill,html body:not(#_) .familiar-cta-btn,html body:not(#_) .services-benefits-cta-btn,html body:not(#_) .exp-cta-btn,html body:not(#_) .access-faq-section__cta-btn,html body:not(#_) .contact-faq-cta-btn,html body:not(#_) .experience-portfolio-btn {
   background: var(--accent-color, var(--accent, #2563EB)) !important;
   background-image: none !important;
-  color: #fff !important;
+  color: #ffffff !important;
   border: 0 !important;
   border-radius: 8px !important;
   font-weight: 700 !important;
@@ -38099,13 +38099,14 @@ body .whatsapp-float {
   padding: 56px 24px;
 }
 }
+
 /* zappy-self-heal */
 .services-excel-access-section { padding: 96px 24px !important; }
+
 .services-excel-access-section .services-excel-access-grid { display: grid !important; }
 
 /* zappy-self-heal */
 html body .services-excel-access-section .services-excel-access-grid { display: grid !important; }
-
 
 html body:not(#_) .index-services-section,
 html body:not(#_) .index-services-section .index-services-lead,
@@ -38159,7 +38160,7 @@ html body:not(#_) .lsh-btn-primary {
 }
 
 html body:not(#_) .btn-primary:not(.hero-clean__btn-whatsapp) {
-  color: #475569 !important;
+  color: #ffffff !important;
 }
 
 html body:not(#_) .access-hero-cta-btn {
@@ -38187,7 +38188,7 @@ html body:not(#_) .services-benefits-cta-btn {
 }
 
 html body:not(#_) .exp-cta-btn {
-  color: #475569 !important;
+  color: #ffffff !important;
 }
 
 html body:not(#_) .access-faq-section__cta-btn {
@@ -38262,7 +38263,7 @@ html body:not(#_) .testi-letters-note {
 }
 
 html body:not(#_) .btn-primary:not(.hero-clean__btn-whatsapp) {
-  color: #1e293b !important;
+  color: #ffffff !important;
 }
 
 html body:not(#_) .index-services-section .index-services-lead {
@@ -38370,7 +38371,7 @@ html body:not(#_) .services-benefits-cta-btn {
 }
 
 html body:not(#_) .exp-cta-btn {
-  color: #475569 !important;
+  color: #ffffff !important;
 }
 
 html body:not(#_) .access-faq-section__cta-btn {
@@ -38574,10 +38575,11 @@ html body:not(#_) {
   font-size: 1.6rem;
 }
 }
+
 /* zappy-self-heal */
 .library-software-schools-section { padding: 72px 24px 80px !important; }
-.library-software-schools-section .lss-feature-list { padding: 0 !important; }
 
+.library-software-schools-section .lss-feature-list { padding: 0 !important; }
 
 /* AI-generated section */
 .numbers-names-section {
@@ -38743,29 +38745,29 @@ html body:not(#_) {
 }
 
 @media (max-width: 520px) {
-  .numbers-names-section {
+.numbers-names-section {
     padding: 56px 16px;
   }
-  
-  .numbers-names-grid {
+
+.numbers-names-grid {
     grid-template-columns: 1fr;
     gap: 14px;
   }
-  
-  .numbers-names-title {
+
+.numbers-names-title {
     font-size: 1.6rem;
     margin-bottom: 1.75rem;
   }
-  
-  .numbers-card {
+
+.numbers-card {
     padding: 22px 20px;
   }
-  
-  .numbers-card-value {
+
+.numbers-card-value {
     font-size: 1.3rem;
   }
-  
-  .numbers-names-pricing {
+
+.numbers-names-pricing {
     font-size: 1rem;
   }
 }
@@ -38843,9 +38845,9 @@ html body:not(#_) {
   padding: 32px 24px 0;
 }
 }
+
 /* zappy-self-heal */
 .access-related-section .access-related-links { padding: 24px 16px 0 !important; }
-
 
 html body:not(#_) .numbers-card-icon svg circle, html body:not(#_) .numbers-card-icon svg path, html body:not(#_) .numbers-card-icon svg rect, html body:not(#_) .numbers-card-icon svg line, html body:not(#_) .numbers-card-icon svg polyline {
   stroke: var(--accent-color, var(--accent, #2563EB));
@@ -38974,23 +38976,104 @@ html body:not(#_) .numbers-card-icon svg circle, html body:not(#_) .numbers-card
 }
 
 @media (max-width: 900px) {
-  .before-start-grid {
+.before-start-grid {
     grid-template-columns: 1fr;
     gap: 20px;
   }
 
-  .before-start-section {
+.before-start-section {
     padding: 60px 16px;
   }
 
-  .before-start-title {
+.before-start-title {
     font-size: 1.7rem;
     margin-bottom: 2rem;
   }
 
-  .before-card {
+.before-card {
     padding: 26px 22px;
   }
+}
+
+body:not(#_z):not(#_y) .familiar-cta-btn, body:not(#_z):not(#_y) .services-benefits-cta-btn, body:not(#_z):not(#_y) .services-btn-primary, body:not(#_z):not(#_y) .abv2__btn-primary, body:not(#_z):not(#_y) .exp-cta-btn, body:not(#_z):not(#_y) .btn-primary-profile, body:not(#_z):not(#_y) .experience-portfolio-btn, body:not(#_z):not(#_y) .btn-primary, body:not(#_z):not(#_y) .software-cta-btn-primary, body:not(#_z):not(#_y) .access-cta__btn {
+  color: #ffffff !important;
+}
+
+body:not(#_z):not(#_y) .btn-pill, body:not(#_z):not(#_y) .contact-submit-btn, body:not(#_z):not(#_y) .contact-faq-cta-btn, body:not(#_z):not(#_y) .contact-reassurance-btn-primary, body:not(#_z):not(#_y) .contact-reassurance-btn-whatsapp, body:not(#_z):not(#_y) .contact-card-action--whatsapp, body:not(#_z):not(#_y) .ssh-btn-primary, body:not(#_z):not(#_y) .lsh-btn-primary, body:not(#_z):not(#_y) .index-cta-btn-primary, body:not(#_z):not(#_y) .hero-cta, body:not(#_z):not(#_y) .familiar-cta-btn span, body:not(#_z):not(#_y) .services-benefits-cta-btn span, body:not(#_z):not(#_y) .services-btn-primary span, body:not(#_z):not(#_y) .abv2__btn-primary span, body:not(#_z):not(#_y) .exp-cta-btn span, body:not(#_z):not(#_y) .btn-primary-profile span, body:not(#_z):not(#_y) .experience-portfolio-btn span, body:not(#_z):not(#_y) .btn-primary span, body:not(#_z):not(#_y) .software-cta-btn-primary span, body:not(#_z):not(#_y) .access-cta__btn span, body:not(#_z):not(#_y) .btn-pill span, body:not(#_z):not(#_y) .contact-submit-btn span, body:not(#_z):not(#_y) .contact-faq-cta-btn span, body:not(#_z):not(#_y) .contact-reassurance-btn-primary span, body:not(#_z):not(#_y) .contact-reassurance-btn-whatsapp span, body:not(#_z):not(#_y) .contact-card-action--whatsapp span, body:not(#_z):not(#_y) .ssh-btn-primary span, body:not(#_z):not(#_y) .lsh-btn-primary span, body:not(#_z):not(#_y) .index-cta-btn-primary span, body:not(#_z):not(#_y) .hero-cta span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .familiar-cta-btn {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .services-benefits-cta-btn {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .services-btn-primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .abv2__btn-primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .exp-cta-btn {
+  color: #ffffff !important;
+}
+
+body:not(#_z):not(#_y) .btn-primary-profile {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .experience-portfolio-btn {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .btn-primary {
+  color: #ffffff !important;
+}
+
+body:not(#_z):not(#_y) .software-cta-btn-primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y) .access-cta__btn {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+@media (min-width: 769px) {
+body:not(#_z) nav.navbar {
+  overflow: visible !important;
+}
+
+body:not(#_z) .navbar .zappy-nav-more-item {
+  position: relative !important;
+}
+
+body:not(#_z) .navbar .zappy-nav-more-item.open > .sub-menu, body:not(#_z) .navbar .zappy-nav-more-item:hover > .sub-menu {
+  display: block !important;
+  max-height: none !important;
+  height: auto !important;
+  overflow: visible !important;
+  left: auto !important;
+  right: 0 !important;
+  width: auto !important;
+  min-width: 210px !important;
+  background: var(--surface-color, var(--surface, var(--surface-color, var(--surface, #FFFFFF)))) !important;
+  border-radius: 10px !important;
+  box-shadow: 0 10px 30px rgba(15,23,42,.15) !important;
+  padding: 6px 0 !important;
+}
+}
+
+.exp-section a.exp-cta-btn[data-element-id="btn-1785330308813-ffozn1qbw"] {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+.blog-improve-system-performance-blog-article-section a.btn-primary[data-element-id="btn-1788266680924-onhydv30u"] {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
 }
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
