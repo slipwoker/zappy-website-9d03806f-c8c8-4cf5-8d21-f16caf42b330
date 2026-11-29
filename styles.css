@@ -40295,6 +40295,23 @@ body:not(#_z):not(#_y):not(#_w):not(#_v) .btn-pill {
 body:not(#_z):not(#_y):not(#_w):not(#_v) .access-cta__btn {
   color: var(--surface-color, var(--surface, #FFFFFF)) !important;
 }
+
+@media (max-width: 1024px) {
+body:not(#_z) nav.navbar {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  background: var(--surface-color, var(--surface, var(--surface-color, var(--surface, #FFFFFF)))) !important;
+}
+
+body:not(#_z) .hero-clean__badge {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+body:not(#_z) .hero-clean__img, body:not(#_z) .hero-clean__btn-whatsapp {
+  filter: none !important;
+}
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
