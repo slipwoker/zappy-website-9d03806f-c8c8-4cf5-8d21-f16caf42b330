@@ -40724,6 +40724,12 @@ body:not(#_z):not(#_y):not(#_w):not(#_v):not(#_u) section.safety-software-cta-se
 body:not(#_z):not(#_y):not(#_w):not(#_v):not(#_u) section.safety-software-cta-section a {
   color: var(--surface-color, var(--surface, #FFFFFF)) !important;
 }
+
+body:not(#_z):not(#_y):not(#_w):not(#_v):not(#_u) section.services-closing-cta-section a.services-btn-outline,body:not(#_z):not(#_y):not(#_w):not(#_v):not(#_u) section.software-cta-section a.software-cta-btn-ghost {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 2px solid var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
