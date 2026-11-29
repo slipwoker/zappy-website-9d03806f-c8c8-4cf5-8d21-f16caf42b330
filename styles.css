@@ -40229,6 +40229,72 @@ body:not(#_z):not(#_y):not(#_w) .services-benefit-desc strong {
 body:not(#_z):not(#_y):not(#_w):not(#_v) .services-benefit-desc strong {
   color: #1e293b !important;
 }
+
+body:not(#_z):not(#_y):not(#_w):not(#_v) .hero-clean__btn-primary, body:not(#_z):not(#_y):not(#_w):not(#_v) .hero-clean__btn-primary span, body:not(#_z):not(#_y):not(#_w):not(#_v) .how-it-works-cta-btn, body:not(#_z):not(#_y):not(#_w):not(#_v) .familiar-cta-btn, body:not(#_z):not(#_y):not(#_w):not(#_v) .services-btn-primary, body:not(#_z):not(#_y):not(#_w):not(#_v) .abv2__btn-primary, body:not(#_z):not(#_y):not(#_w):not(#_v) .btn-primary-profile, body:not(#_z):not(#_y):not(#_w):not(#_v) .software-cta-btn-primary, body:not(#_z):not(#_y):not(#_w):not(#_v) .ssh-btn-primary, body:not(#_z):not(#_y):not(#_w):not(#_v) .lsh-btn-primary, body:not(#_z):not(#_y):not(#_w):not(#_v) .btn-pill, body:not(#_z):not(#_y):not(#_w):not(#_v) .access-cta__btn {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w):not(#_v) .services-benefit-desc strong {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w):not(#_v) .how-it-works-cta-btn {
+  background: var(--accent-color, var(--accent, #2563EB)) !important;
+  border: 1px solid var(--accent-color, var(--accent, #2563EB)) !important;
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+  padding: 14px 28px !important;
+  border-radius: 10px !important;
+  display: inline-block !important;
+  text-decoration: none !important;
+}
+
+body:not(#_z):not(#_y):not(#_w):not(#_v) .services-benefit-desc strong {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w):not(#_v) .hero-clean__btn-primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w):not(#_v) .hero-clean__btn-primary span {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w):not(#_v) .familiar-cta-btn {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w):not(#_v) .services-btn-primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w):not(#_v) .abv2__btn-primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w):not(#_v) .btn-primary-profile {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w):not(#_v) .software-cta-btn-primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w):not(#_v) .ssh-btn-primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w):not(#_v) .lsh-btn-primary {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w):not(#_v) .btn-pill {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
+
+body:not(#_z):not(#_y):not(#_w):not(#_v) .access-cta__btn {
+  color: var(--surface-color, var(--surface, #FFFFFF)) !important;
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
